@@ -1,0 +1,17 @@
+{
+  "talelib.position": "Позиция",
+  "talelib.position.topLeft": "Вверху слева",
+  "talelib.position.topRight": "Вверху справа",
+  "talelib.position.bottomLeft": "Внизу слева",
+  "talelib.position.bottomRight": "Внизу справа",
+  "talelib.position.middle": "Над XP-баром",
+  "talelib.position.desc": "Нажмите в любом месте экрана, чтобы изменить позицию элемента",
+  "talelib.position.desc.move": "Используйте §eклавиши-стрелки§r для точной настройки позиции элемента",
+  "talelib.option.invalid": "Некоторые значения в конфиге некорректны: %s.\nВы можете выйти, нажав ESC, но конфиг не сохранится",
+  "talelib.option.reset": "Сбросить настройки",
+  "talelib.config.title": "Настройки Talelib",
+  "talelib.config.buttonInOptions": "Кнопка в настройках",
+  "talelib.config.modMenuIntegration": "Интеграция с ModMenu",
+  "talelib.config.headName": "Имя игрока для головы в настройках",
+  "modmenu.descriptionTranslation.talelib": "TaleLib utility library • Discord: xtale.ex"
+}

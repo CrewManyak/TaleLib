@@ -1,0 +1,16 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MPL-2.0"
+issueTrackerURL = "https://github.com/xtale/talelib/issues"
+
+[[mods]]
+modId = "talelib_test"
+displayName = "talelib test"
+version = "0.0.0"
+
+[[dependencies.talelib_test]]
+modId = "talelib"
+type = "required"
+versionRange = "*"
+ordering = "NONE"
+side = "CLIENT"

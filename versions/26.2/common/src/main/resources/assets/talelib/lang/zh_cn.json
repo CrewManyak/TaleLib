@@ -1,0 +1,11 @@
+{
+  "talelib.position": "位置",
+  "talelib.position.topLeft": "左上角",
+  "talelib.position.topRight": "右上角",
+  "talelib.position.bottomLeft": "左下角",
+  "talelib.position.bottomRight": "右下角",
+  "talelib.position.middle": "在经验栏上方",
+  "talelib.position.desc": "点击屏幕上的某个地方来改变元素的位置。",
+  "talelib.position.desc.move": "按§e方向键§r来精确调整元素的位置。",
+  "modmenu.descriptionTranslation.talelib": "TaleLib utility library • Discord: xtale.ex"
+}

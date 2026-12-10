@@ -1,0 +1,11 @@
+.gradle/
+**/.gradle/
+**/build/
+**/.git/
+**/.idea/
+**/.vscode/
+**/out/
+**/target/
+**/node_modules/
+**/.venv/
+*.log

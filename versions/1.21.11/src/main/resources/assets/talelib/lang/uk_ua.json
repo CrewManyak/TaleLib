@@ -1,0 +1,17 @@
+{
+  "modmenu.descriptionTranslation.talelib": "TaleLib utility library • Discord: xtale.ex",
+  "talelib.position": "Позиція",
+  "talelib.position.topLeft": "Зверху зліва",
+  "talelib.position.topRight": "Зверху справа",
+  "talelib.position.bottomLeft": "Знизу зліва",
+  "talelib.position.bottomRight": "Знизу справа",
+  "talelib.position.middle": "Вище шкали досвіду",
+  "talelib.position.desc": "Клацніть десь на екрані, щоб змінити положення елемента",
+  "talelib.position.desc.move": "Натисніть §клавіші стрілок§r, щоб точно налаштувати положення елемента",
+  "talelib.option.invalid": "Деякі значення, в налаштуваннях, недійсні: %s\nВи можете вийти, натиснувши Escape, але налаштування не буде збережено",
+  "talelib.option.reset": "Скинути",
+  "talelib.config.title": "Налаштування Talelib",
+  "talelib.config.buttonInOptions": "Кнопка в налаштуваннях",
+  "talelib.config.modMenuIntegration": "Інтеграція Mod Menu",
+  "talelib.config.headName": "Головна назва в налаштуваннях"
+}

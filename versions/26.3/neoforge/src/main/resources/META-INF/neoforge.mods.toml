@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MPL-2.0"
+issueTrackerURL = "https://github.com/uku3lig/ukulib/issues"
+
+[[mods]]
+modId = "talelib"
+displayName = "TaleLib"
+version = "${version}"
+
+iconFile = "assets/talelib/icon.png"
+bannerFile = "assets/talelib/icon.png"
+authors = "xtale; based on uku3lig"
+description = "TaleLib utility library forked from Ukulib by uku3lig."
+displayURL = "https://xtale.github.io/talelib"
+
+[[dependencies.talelib]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.talelib]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3.0.0-beta,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[mixins]]
+config = "talelib-common.mixins.json"

@@ -1,0 +1,17 @@
+{
+  "modmenu.descriptionTranslation.talelib": "TaleLib utility library • Discord: xtale.ex",
+  "talelib.position": "Урын",
+  "talelib.position.topLeft": "Өске сул",
+  "talelib.position.topRight": "Өске уң",
+  "talelib.position.bottomLeft": "Аскы сул",
+  "talelib.position.bottomRight": "Аскы уң",
+  "talelib.position.middle": "XP аслыгыннан югарырак",
+  "talelib.position.desc": "Элементның урынын үзгәртү өчен каядыр экранга басыгыз.",
+  "talelib.position.desc.move": "Элементның урынын төгәл төзәтү өчен §eУк төймәләренә§r басыгыз.",
+  "talelib.option.invalid": "Көйләүдә кертелгән кайбер кыйммәтләр дөрес түгел: %s.\n«Esc» төймәсенә басып, Сез һаман да чыга аласыз, ләкин көйләү сакланмаячак.",
+  "talelib.option.reset": "Әүвәлге",
+  "talelib.config.title": "Talelib көйләүләре",
+  "talelib.config.buttonInOptions": "Көйләүләрдә төймә",
+  "talelib.config.modMenuIntegration": "ModMenu интеграциясе",
+  "talelib.config.headName": "Башның кулланучы исеме көйләүләрдә"
+}
