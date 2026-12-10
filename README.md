@@ -1,8 +1,8 @@
-# TaleLib source
+# TaleLib source code
 
-TaleLib source projects by Minecraft version. Each directory under `versions/` is a standalone Gradle project.
+TaleLib source projects, organized by Minecraft version. Each folder under the `versions/` directory is an independent Gradle project.
 
-TaleLib is derived from Ukulib by uku3lig. Upstream notices are retained; see each version's `LICENSE` and `FORK_NOTICE.md`.
+Notices regarding the original project have been preserved; please refer to the `LICENSE` and `FORK_NOTICE.md` files for the respective version.
 
 | Minecraft | Source |
 |---|---|
